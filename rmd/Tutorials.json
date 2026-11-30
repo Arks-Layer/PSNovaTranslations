@@ -1346,33 +1346,33 @@
   },
   "780222": {
     "OriginalText": "\n・クラスレベル200追加\n  レベルの上限が100→200に上昇\n\n・難易度スーパーハード＆エクストラハード\n エネミーLv.101以上のクエスト追加\n 新しいエネミー追加\n ※オルクスの約束スーパーハード開放クリア後\n ※オルクスの約束エクストラハード開放クリア後\n",
-    "Text": "",
-    "Enabled": false
+    "Text": "・Class Level cap: 100→200\n\n・New Difficulties: Super Hard & Extra Hard:\nQuests added with enemies at Lv.101+\nnew enemies added\n\n※Clear \"Orcus' Request\" to unlock",
+    "Enabled": true
   },
   "780223": {
     "OriginalText": "\n・ＧＡ、テクニックのレベル30追加\n レベルの上限が20→30に上昇\n ※クラスカウンターLv.5の設置が必要\n\n・レアリティ★11～15の新装備アイテム登場\n 武器、防具、アタッチパーツが追加\n ※武器防具ショップLv.5の設置が必要\n ※特定の素村が必要\n",
-    "Text": "",
-    "Enabled": false
+    "Text": "・GA & Techs: Cap raised 20→30\n※Requires a Class Counter Lv.5\n\n・New equipment rarity ★11～15: New weapons,\narmor, & attachments\n※Requires a Weapons & Armor Shop Lv.5\n※Specific materials required",
+    "Enabled": true
   },
   "780224": {
     "OriginalText": "\n・新しい施設『コア精錬所』\n アタッチパーツの特殊能力の付け替え、\n 合成によるコア強化が可能\n\n・コールドスリープルームに\n 新キャラクターを追加\n\n・トライアルクエスト追加\n ワールドマップの「追加クエスト」に\n ＰＴアタック用クエストが出現\n ※ベリーハード追加後",
-    "Text": "",
-    "Enabled": false
+    "Text": "・New Facility: \"Core Refinery\"\nAllows you to swap out abilities\nof attachments & enhance cores\n\n・Cold Sleep Room: Added new characters\n\n・New Quests: PT Attack. Must be a\nparty & VH unlocked.",
+    "Enabled": true
   },
   "780225": {
     "OriginalText": "\n・『武器エクステンド』\n 武器Ａに武器Ｂを合成して\n 性能を変化させる機能\n ※ヨミの約束武器合成研究クリア後\n\n・『再キャラクタークリエイト』\n レベル等を引き継いだ状態で\n 再度キャラクタークリエイトが可能\n ※リーティアの約束コールドスリープ改造\n  クリア後\n",
-    "Text": "",
-    "Enabled": false
+    "Text": "・Weapon Extention: Fuse weapons to alter its stats.\n※Clear \"Yomi's Request\" to unlock\n\n・Recreate Character: Edit your character without touching\nyour stats.\n※Clear \"Rietheia's Request\" to unlock",
+    "Enabled": true
   },
   "780226": {
     "OriginalText": "\n・オペレーター交代の拡張\n キサラ、リーティア以外のキャラクターを\n オペレーターに設定可能\n ※約束の達成等が必要\n ※オペレーター交代でゲーム進行の差異なし\n\n・サイドストーリー\n ガーネット編とサンシャウト編の\n 共通エピローグを追加\n ※双方の第３話クリアが必要\n",
-    "Text": "",
-    "Enabled": false
+    "Text": "・Expanded Operator Selection: Change operators other\nthan Kisara & Rietheia.\n※Requires high affection levels\n\n・Added a shared epilogue for the Garnet\n& Sunshout arcs\n※Must complete both stories",
+    "Enabled": true
   },
   "780227": {
     "OriginalText": "\n・アイテム追加\n ＤＬＣ配信済みの装備アイテム、\n サイドストーリーのクリア報酬の作成が可能\n ※各ストーリーのクリア後\n\n・特殊能力、スキル説明文の修正\n その他、不具合修正\n\n[a 03]【ご注意】\n新しいバージョンでセーブしたデータは\n古いバージョンでロードできなくなります。[b]",
-    "Text": "",
-    "Enabled": false
+    "Text": "・New craftable items: Create weapons from\ncertain DLCs & side stories.\n※Clear each story to use\n\n[a 03][Important Notice]\nData saved in newer versions cannot be\nimported back into older versions.[b]",
+    "Enabled": true
   },
   "780228": {
     "OriginalText": "\n合成後に武器Ｂは消滅しますが、\nアタッチパーツは手元に残ります。\n\n[a 03]※すでに合成済みの武器、\n 再入手できない貴重な武器は\n 武器Ｂとして合成不可[b]\n\n合成にはホワイトチケットを消費します。\n必要数は合成する武器Ｂのレアリティで\n変化します。",
